@@ -1,3 +1,22 @@
+
+<p>
+    Как запустить: <br />
+    <ol>
+        <li>Скачать проект из репозитория</li>
+        <li>composer install</li>
+        <li>Скопировать .env.example в .env</li>
+        <li>Прописать доступы к БД в .env</li>
+        <li>Запустить миграции php artisan migrate:fresh --seed</li>
+        <li>npm install</li>
+        <li>Запустить сервер php artisan serve</li>
+        <li>npm run dev</li>
+        <li>По адресу http://localhost:8000/ будет проект</li>
+        <li>Авторизация: login - test@example.com Pass - 123</li>
+        <li>Можно работать</li>
+    </ol>
+</p>
+
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
